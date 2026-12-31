@@ -456,11 +456,13 @@ class SidebarSector(QWidget):
         
         fieldButtonsLayout = QHBoxLayout()
         
-        self.addUserdataButton = QToolButton(icon=icons.ICON_NEW)
+        self.addUserdataButton = QToolButton()
+        self.addUserdataButton.setIcon(icons.ICON_NEW)
         self.addUserdataButton.setToolTip("Add user data field")
         self.addUserdataButton.clicked.connect(self.addUserdata)
         
-        self.removeUserdataButton = QToolButton(icon=icons.ICON_DELETE)
+        self.removeUserdataButton = QToolButton()
+        self.removeUserdataButton.setIcon(icons.ICON_DELETE)
         self.removeUserdataButton.setToolTip("Remove user data field")
         self.removeUserdataButton.clicked.connect(self.removeUserdata)
         
